@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mona Mamdouh | Web Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <div class="logo">Engr. Mona</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificate</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="resume.pdf" class="btn-download nav-download" target="_blank" style="display:none;">Download CV</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:16px;">
+      <a href="resume.pdf" class="btn-download" target="_blank">Download CV</a>
+      <button class="menu-toggle" id="menuToggle">&#9776;</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <div class="eyebrow"><span id="typedText"></span><span class="typed-cursor">|</span></div>
+      <p>Full Stack Developer with hands-on experience building responsive, user-focused web applications using React, Next.js, and TypeScript. Strong focus on UX design, SEO optimization, and clean, accessible interfaces. Experienced in front-end and back-end development, including REST APIs, database design, and deployment.</p>
+      <div class="hero-buttons">
+        <a href="https://github.com/Mona-998" target="_blank" rel="noopener" class="btn-primary">Github</a>
+        <a href="#contact" class="btn-secondary">Contact Me</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">About Me</span>
+      <h2>Get to know me </h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm a Full Stack Developer with hands-on experience building responsive, user-focused web applications using React, Next.js, and TypeScript, along with Tailwind CSS for clean, accessible interfaces.</p>
+        <p>I work across the full stack — from designing interfaces in Figma with a user-centered approach, to building REST APIs with Node.js, to designing database schemas with PostgreSQL. I care about SEO optimization, PWA development, and shipping products that are fast, accessible, and easy to use.</p>
+        <p>I'm comfortable owning a project end-to-end: UX/UI design, front-end and back-end development, and deployment — using Git, GitHub, and Docker along the way.</p>
+      </div>
+      <div class="skills-mini">
+        <div class="skill-card"><h4>React & Next.js</h4><p>Building modern web apps</p></div>
+        <div class="skill-card"><h4>TypeScript</h4><p>Reliable, typed application code</p></div>
+        <div class="skill-card"><h4>Node.js & REST APIs</h4><p>Backend logic & integration</p></div>
+        <div class="skill-card"><h4>PostgreSQL</h4><p>Database design & management</p></div>
+        <div class="skill-card"><h4>Figma & UX/UI</h4><p>User-centered design</p></div>
+        <div class="skill-card"><h4>SEO & PWA</h4><p>Discoverability & installable apps</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" style="background:var(--light);" id="experience">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">Career Journey</span>
+      <h2>Work Experience </h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="date">2023 – Present</div>
+        <h3>Web Developer</h3>
+        <div class="company">Self-employed · Remote</div>
+        <ul>
+          <li>Built and delivered responsive websites for clients using React, Next.js, and Tailwind CSS.</li>
+          <li>Designed user interfaces in Figma with a focus on UX best practices.</li>
+          <li>Implemented SEO optimization strategies to improve site visibility and performance.</li>
+        </ul>
+      </div>
+      <div class="timeline-item">
+        <div class="date">May 2021 – August 2025</div>
+        <h3>Administrative Assistant</h3>
+        <div class="company">Dubai Health Authority · Dubai, UAE</div>
+        <ul>
+          <li>Managed administrative operations and coordinated cross-departmental workflows.</li>
+        </ul>
+      </div>
+      <div class="timeline-item">
+        <div class="date">May 2020 – August 2020</div>
+        <h3>Software Engineer Trainee</h3>
+        <div class="company">Etisalat · Remote</div>
+        <ul>
+          <li>Collaborated with a cross-functional team to develop and deploy web-based applications, ensuring timely delivery and high performance.</li>
+          <li>Wrote clean, efficient code using Python, Java, and SQL to support various business operations.</li>
+          <li>Assisted in testing and debugging applications, identifying bugs and applying fixes to improve system stability.</li>
+          <li>Provided technical support to team members and users, troubleshooting issues and offering timely solutions.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">Portfolio</span>
+      <h2>Featured Project </h2>
+    </div>
+    <div class="projects-grid" style="max-width:820px;margin:0 auto;">
+      <div class="project-card">
+        <!-- <div class="project-thumb"></div> -->
+        <div class="project-body">
+          <h3>Sleep Guard — Sleep Apnea Monitoring Platform</h3>
+          <p>A graduation project with the Biomedical Engineering team: a medical device that alerts sleep apnea patients when their oxygen levels drop during sleep.</p>
+          <p>Shop the device at <a href="https://sleepguard-delta.vercel.app/" target="_blank" rel="noopener" style="color:var(--primary);text-decoration:underline;"><strong>sleepguard-delta.vercel.app</strong></a>. Once you receive it, switch to <a href="https://sleepguardapp.vercel.app/" target="_blank" rel="noopener" style="color:var(--primary);text-decoration:underline;"><strong>sleepguardapp.vercel.app</strong></a> to track your live sensor data and health charts.</p>
+          <ul>
+            <li>Designed the UX/UI in Figma for both the store and the customer portal.</li>
+            <li>Built the frontend with React, Next.js, and TypeScript, with SEO optimization.</li>
+            <li>Built the customer portal as an installable PWA with live sensor data and health charts.</li>
+            <li>Built the backend with Node.js, PostgreSQL, Stripe payments, and NextAuth authentication.</li>
+          </ul>
+          <div style="margin:14px 0 4px;">
+            <span class="tag">React</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Stripe</span>
+            <span class="tag">PWA</span>
+          </div>
+          <div class="project-links">
+            <a href="https://sleepguard-delta.vercel.app/" target="_blank" rel="noopener" class="link-primary"> 1. Buy the Device</a>
+            <a href="https://sleepguardapp.vercel.app/" target="_blank" rel="noopener" class="link-secondary"> 2. Track Your Data</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" style="background:var(--light);" id="skills">
+  <div class="container">
+    <div class="section-title">
+    
+      <h2>My Skills </h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-box"><h4>Figma</h4><p>UX/UI & user-centered design</p></div>
+      <div class="skill-box"><h4>React & Next.js</h4><p>Frontend development</p></div>
+      <div class="skill-box"><h4>JavaScript (ES6+)</h4><p>Interactive UI logic</p></div>
+      <div class="skill-box"><h4>Tailwind CSS & HTML5</h4><p>Responsive, accessible interfaces</p></div>
+      <div class="skill-box"><h4>Node.js & REST API</h4><p>Backend development</p></div>
+      <div class="skill-box"><h4>PostgreSQL</h4><p>Database design</p></div>
+      <div class="skill-box"><h4>Git, GitHub & Docker</h4><p>DevOps & version control</p></div>
+      <div class="skill-box"><h4>SEO & PWA</h4><p>Discoverability & installable apps</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section class="section" id="certificates">
+  <div class="container">
+    <div class="section-title">
+
+      <h2>Certificates</h2>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <div class="cert-icon">U</div>
+        <div>
+          <h4>Undergraduate Research Conference on Applied Computing</h4>
+          <p>Zayed University · 2020</p>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">W</div>
+        <div>
+          <h4>Web Designing</h4>
+          <p>Aptech Training Institute · Issued Jan 2021</p>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">S</div>
+        <div>
+          <h4>Basics of Strategic Management</h4>
+          <p>International Business Management Institute (IBMI) · Issued Jul 2024</p>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">F</div>
+        <div>
+          <h4>Introduction to Front-End Development</h4>
+          <p>Meta · Issued Dec 2025</p>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">L</div>
+        <div>
+          <h4>Strategic Leadership</h4>
+          <p>London School of Business Administration · 2025</p>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">U</div>
+        <div>
+          <h4>Foundations of User Experience (UX) Design</h4>
+          <p>Google · 2026</p>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">W</div>
+        <div>
+          <h4>Build Wireframes and Low-Fidelity Prototypes</h4>
+          <p>Google · 2026</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="section-title">
+  
+      <h2>Contact Me</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>I'm open to web developer opportunities and collaborations. Feel free to reach out!</p>
+        <div class="contact-item"><div class="icon">@</div><div>moibra889@gmail.com</div></div>
+        <div class="contact-item"><div class="icon">P</div><div>+971 50 104 4270</div></div>
+        <div class="contact-item"><div class="icon">L</div><div>linkedin.com/in/mona-mamdouh99</div></div>
+        <div class="contact-item"><div class="icon">📍</div><div>Sharjah, UAE</div></div>
+    
+      </div>
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2023 Mona Mamdouh. All rights reserved.
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
